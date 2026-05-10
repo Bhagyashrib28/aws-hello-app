@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AWS Web App</title>
+</head>
+
+<body style="text-align:center;font-family:Arial;">
+
+    <h1>Welcome to AWS Web App</h1>
+    <h3>Hello World from AWS</h3>
+
+    <hr>
+
+    <h2>Simple Calculator</h2>
+
+    <input id="a" placeholder="Number 1">
+    <input id="b" placeholder="Number 2">
+    <br><br>
+
+    <button onclick="add()">Add</button>
+
+    <h3 id="result"></h3>
+
+    <hr>
+
+    <h2>About Section</h2>
+    <p>This is a simple web application hosted on AWS.</p>
+
+    <script>
+        function add() {
+            let x = parseInt(document.getElementById('a').value);
+            let y = parseInt(document.getElementById('b').value);
+            document.getElementById('result').innerText = "Result: " + (x + y);
+        }
+    </script>
+
+</body>
+</html>
